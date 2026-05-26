@@ -1,76 +1,145 @@
-
-body{
-margin: 0;
-padding: 0;
-box-sizing: border-box;
-background-color: #aa3bff;
-
-}
-.Home{
-    width: 100%;
-    height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-.container{
-    width: 400px;
-    height: 500px;
-    box-shadow: 0px 0px 10px #0000004d;
-     background-color: #aa3bff;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    border-radius: 10px;
-    margin: 80px auto;
+html {
+  font-size: 16px;
 }
 
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #aa3bff;
+  font-family: Arial, sans-serif;
+}
+
+/* Wrapper */
+.Home {
+  width: 100%;
+  min-height: 100dvh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+/* Container */
+.container {
+  width: 100%;
+  max-width: 26rem; /* ~416px */
+  background-color: #aa3bff;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 0.625rem;
+  box-shadow: 0 0 0.625rem #0000004d;
+
+  padding: 1.25rem;
+  box-sizing: border-box;
+}
+
+/* Form */
 form {
-    width: 500px;
-     background-color: #aa3bff;
-} 
-.DISPLAY{
-    width: 100%;
-    height: 70px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    border-radius: 10px;
-    margin-bottom: 20px;
-   
+  width: 100%;
 }
-.DISPLAY input{
-    width: 80%;
-    height: 90%;
-    border: rgba(224, 99, 83, 0.336) solid 2px;
-    border-radius: 15px;
-    background-color: transparent;
-    font-size: 40px;
-    text-align: left;
-    padding-left: 10px;
-    padding-right: 10px;
-     color: #ff623b;
+
+/* DISPLAY */
+.DISPLAY {
+  width: 100%;
+  height: 4.375rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 1.25rem;
 }
-.buttons{
-    width: 100%;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: center;
+
+.DISPLAY input {
+  width: 100%;
+  height: 100%;
+  border: 0.125rem solid rgba(224, 99, 83, 0.336);
+  border-radius: 0.9375rem;
+  background-color: transparent;
+  font-size: 2rem;
+  padding: 0 0.625rem;
+  color: #ff623b;
+  box-sizing: border-box;
+  outline: none;
 }
-.buttons div{
-    width: 90%;
-    display: block;
-    margin: auto;
+
+/* BUTTONS */
+.buttons {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.625rem;
 }
-.buttons div input{
-    width: 80px;
-    height: 60px;
-    border-radius: 10px;
-    border: rgba(170, 59, 255, 0.5) solid 1px;
-    margin: 5px ;
-    cursor: pointer;
-    color: #ff623b;
-    font-size: medium;
+
+.buttons div {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.buttons div input {
+  flex: 1 1 4.375rem;
+  height: 3.4375rem;
+  border-radius: 0.625rem;
+  border: 0.0625rem solid rgba(170, 59, 255, 0.5);
+  cursor: pointer;
+  color: #ff623b;
+  font-size: 1rem;
+  min-width: 4.375rem;
+  transition: 0.2s;
+}
+
+.buttons div input:active {
+  transform: scale(0.95);
+}
+
+/* ===================== */
+/* Tablet */
+/* ===================== */
+@media screen and (max-width: 768px) {
+  .container {
+    max-width: 90%;
+    padding: 1rem;
+  }
+
+  .DISPLAY input {
+    font-size: 1.75rem;
+  }
+
+  .buttons div input {
+    height: 3rem;
+    font-size: 0.9rem;
+  }
+}
+
+/* ===================== */
+/* Mobile */
+/* ===================== */
+@media screen and (max-width: 480px) {
+  .Home {
+    align-items: flex-start;
+    padding: 0.75rem;
+  }
+
+  .container {
+    max-width: 100%;
+    padding: 1rem;
+    border-radius: 0.5rem;
+  }
+
+  .DISPLAY input {
+    font-size: 1.5rem;
+  }
+
+  .buttons div input {
+    flex: 1 1 3.5rem;
+    height: 2.8rem;
+    font-size: 0.8rem;
+    min-width: 3.5rem;
+  }
 }

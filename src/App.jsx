@@ -40,7 +40,8 @@ function App() {
       <div>
         <input type="button" value="00" onClick={() => setValue(Value + "00")} />
         <input type="button" value="0" onClick={() => setValue(Value + "0")} />
-        <input type="button" style={{  width: "170px",height: "60px"}} value="=" onClick={() => setValue(eval(Value))} />
+        <input type="button" value="%" onClick={() => setValue(Value + "%")} />
+        <input type="button" value="=" onClick={() => setValue(eval(Value))} />
       </div>
       </div>
     </from>
